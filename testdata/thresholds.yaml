@@ -1,0 +1,10 @@
+# logsieve optional detection thresholds
+scan_404_threshold: 10
+scan_window_seconds: 60
+cred_stuff_threshold: 5
+cred_stuff_window_seconds: 60
+webshell_entropy_threshold: 3.8
+exfil_single_bytes: 5242880
+exfil_cumulative_bytes: 20971520
+exfil_window_seconds: 300
+webhook_window_seconds: 300
